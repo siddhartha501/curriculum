@@ -7,7 +7,7 @@ Ciudad de México (CDMX)
 ---
 
 ## Resumen
-Adjunto técnico en institución pública con experiencia en **levantamiento de requerimientos**, **automatización de procesos administrativos** y **apoyo a la definición de lineamientos de sistemas de gestión**. Enfoque práctico en optimización operativa mediante **macros, scripts y Power Query**, reduciendo carga manual y mejorando consistencia de la información. Estudiante de **Ingeniería en Sistemas**, con perfil técnico-analítico y orientación a mejora continua.
+Adjunto técnico en institución pública con enfoque en análisis de procesos, levantamiento de requerimientos funcionales y automatización administrativa. Orientado a la optimización operativa mediante macros, scripts y Power Query, con énfasis en estandarización, reducción de carga manual y consistencia de la información. Estudiante de Ingeniería en Sistemas, con perfil técnico-analítico y orientación a mejora continua.
 
 ---
 

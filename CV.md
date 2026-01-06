@@ -1,59 +1,62 @@
-# SIDDHARTHA RAFAEL RAMIREZ CAMPOS
-**Adjunto Técnico · Automatización de Procesos · Sistemas**
-Ciudad de México (CDMX)  
-📧 rafaelsiddhartha.racam@gmail.com | 📱 +52 55 7741 0126  
-🔗 LinkedIn: [pendiente] | Portafolio/GitHub: [pendiente]
+# SIDDHARTHA RAFAEL RAMÍREZ CAMPOS
+Adjunto Técnico | Automatización de Procesos | Sistemas  
+Ciudad de México (CDMX)
+
+📧 rafaelsiddhartha.racam@gmail.com  
+📱 +52 55 7741 0126  
+🔗 LinkedIn: https://www.linkedin.com/in/siddhartha-campos-26225a1a2/
 
 ---
 
-## Resumen
-Adjunto técnico en institución pública con enfoque en análisis de procesos, levantamiento de requerimientos funcionales y automatización administrativa. Orientado a la optimización operativa mediante macros, scripts y Power Query, con énfasis en estandarización, reducción de carga manual y consistencia de la información. Estudiante de Ingeniería en Sistemas, con perfil técnico-analítico y orientación a mejora continua.
+## PERFIL PROFESIONAL
+Adjunto técnico en institución pública con experiencia en análisis de procesos, levantamiento de requerimientos funcionales y automatización administrativa. Especializado en optimización operativa mediante Excel avanzado, macros (VBA) y Power Query, orientado a la reducción de tiempos operativos, eliminación de captura manual y estandarización documental. Estudiante de Ingeniería en Sistemas (76 % de avance académico) con perfil técnico-analítico y enfoque en mejora continua en entornos institucionales.
 
 ---
 
-## Experiencia
+## EXPERIENCIA PROFESIONAL
 
 ### Fiscalía General de Justicia — Ciudad de México  
 **Jefe de Oficina (formal) / Adjunto Técnico (funcional)**  
-*04/2025 – Presente*
+04/2025 – Presente
 
-- Apoyo en el **levantamiento de requerimientos funcionales** para el Sistema de Control de Gestión (SCG), coordinando necesidades entre áreas usuarias y técnicas.
-- Participación en la **creación y ajuste de lineamientos operativos** del SCG, alineados a procesos reales del área.
-- **Automatización de procesos administrativos** mediante macros en Excel, scripts y Power Query, eliminando tareas repetitivas.
-- Desarrollo de soluciones para la **automatización de multas y oficios del parque vehicular**, mejorando tiempos de respuesta y estandarización documental.
-- Soporte técnico operativo a usuarios, facilitando adopción de herramientas y nuevos flujos de trabajo.
+- Participé en el levantamiento y análisis de requerimientos funcionales para el Sistema de Control de Gestión (SCG), coordinando información entre áreas usuarias y técnicas.
+- Colaboré en la elaboración y ajuste de lineamientos operativos del SCG, alineados a procesos reales del área.
+- Automatizé procesos administrativos mediante Excel avanzado (macros/VBA) y Power Query, eliminando tareas repetitivas y reduciendo dependencia de captura manual.
+- Diseñé e implementé soluciones de automatización para la generación de multas y oficios del parque vehicular, mejorando la estandarización documental.
+- Brindé soporte técnico operativo a usuarios finales, facilitando la adopción de nuevas herramientas y flujos de trabajo.
 
-**Impacto (a validar):**
-- Reducción de tiempos operativos en procesos clave: **[~__%]**
-- Disminución de errores manuales en generación de documentos: **[impacto cualitativo]**
-- Procesos automatizados activos: **[número aproximado]**
-
----
-
-## Proyectos e Iniciativas
-
-### Automatización de Multas y Oficios — FGJ
-**Rol:** Diseñador y ejecutor técnico  
-**Herramientas:** Excel avanzado, VBA (macros), Power Query  
-**Resultado:**
-- Generación automática de documentos.
-- Menor dependencia de captura manual y mayor trazabilidad.
-
-### Apoyo al Sistema de Control de Gestión (SCG)
-**Rol:** Soporte técnico y análisis funcional  
-**Herramientas:** Documentación funcional, análisis de procesos  
-**Resultado:**
-- Requerimientos más claros para desarrollo.
-- Lineamientos operativos alineados a la realidad del área.
+**Impacto operativo:**
+- Reduje el tiempo de búsqueda y generación de multas de aproximadamente **3 días de trabajo humano** a **~2 horas de procesamiento automatizado**.
+- Disminuí de forma significativa los errores manuales en la generación de documentos mediante automatización de procesos.
+- Implementé y mantuve **3 procesos automatizados en operación**: multas, control de almacén y reportes de mobiliario.
 
 ---
 
-## Habilidades Técnicas
+## PROYECTOS E INICIATIVAS RELEVANTES
+
+**Automatización de Multas, Almacén y Reportes de Mobiliario — FGJ**  
+Rol: Diseñador y ejecutor técnico  
+Herramientas: Excel avanzado, VBA (macros), Power Query  
+Resultados:
+- Generación automática de documentos administrativos.
+- Reducción drástica de tiempos de procesamiento.
+- Mayor trazabilidad y consistencia de la información.
+
+**Apoyo al Sistema de Control de Gestión (SCG)**  
+Rol: Soporte técnico y análisis funcional  
+Herramientas: Documentación funcional, análisis de procesos  
+Resultados:
+- Requerimientos funcionales más claros para desarrollo.
+- Lineamientos operativos alineados a la realidad operativa del área.
+
+---
+
+## HABILIDADES TÉCNICAS
 
 **Automatización y datos**
-- Excel avanzado (macros, fórmulas complejas)
+- Excel avanzado (macros, VBA, fórmulas complejas)
 - Power Query
-- Scripts administrativos
+- Automatización de procesos administrativos
 
 **Análisis y sistemas**
 - Levantamiento de requerimientos
@@ -67,14 +70,15 @@ Adjunto técnico en institución pública con enfoque en análisis de procesos, 
 
 ---
 
-## Educación
+## EDUCACIÓN
 
 **Ingeniería en Sistemas** — En curso  
-UNITEC
+UNITEC  
+9.º cuatrimestre · **76 % de avance académico**
 
 ---
 
-## Información adicional
+## INFORMACIÓN ADICIONAL
 - Experiencia en entornos institucionales y procesos regulados.
-- Perfil técnico-operativo con enfoque en automatización.
+- Perfil técnico-operativo con enfoque en automatización y mejora continua.
 - Disponibilidad para roles técnicos, administrativos o híbridos.
